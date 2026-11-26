@@ -1,4 +1,14 @@
 res://tcsn/
+res://Animaciones/mago skills/velocidad/
+res://Animaciones/mago skills/mana/
+res://Animaciones/mago skills/vida/
+res://Animaciones/mago skills/daño/
+res://Animaciones/Mago levelup/
+res://Animaciones/idle/
+res://Animaciones/w Enemy Orco 1/attack/atras/
+res://Animaciones/w Enemy Orco 1/attack/derecha/
+res://Animaciones/w Enemy Orco 1/attack/izquierda/
+res://Animaciones/w Enemy Orco 1/attack/adelante/
 res://Animaciones/Bola de fuego destroy/
 res://Animaciones/Bola de fuego/
 res://sprite/
@@ -10,6 +20,3 @@ res://Animaciones/w Enemy Orco 1/Down/
 res://Animaciones/w Enemy Orco 1/Up/
 res://gd/
 res://Animaciones/up/
-res://Animaciones/right/
-res://Animaciones/left/
-res://Animaciones/down/

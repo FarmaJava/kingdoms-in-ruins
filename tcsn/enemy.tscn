@@ -13,10 +13,26 @@
 [ext_resource type="Texture2D" uid="uid://bypmrxfilcg3g" path="res://Animaciones/w Enemy Orco 1/Up/sprite_10.png" id="11_7s4uy"]
 [ext_resource type="Texture2D" uid="uid://cftqlvc3avpha" path="res://Animaciones/w Enemy Orco 1/Up/sprite_11.png" id="12_jv7cc"]
 [ext_resource type="Texture2D" uid="uid://c51nw68ruach6" path="res://Animaciones/w Enemy Orco 1/Up/sprite_12.png" id="13_f8nk1"]
-[ext_resource type="Texture2D" uid="uid://j3h7xfjybjpx" path="res://Animaciones/w Enemy Orco 1/attack/sprite_05.png" id="14_awnwb"]
-[ext_resource type="Texture2D" uid="uid://ps3761wmuokh" path="res://Animaciones/w Enemy Orco 1/attack/sprite_06.png" id="15_xxlj0"]
-[ext_resource type="Texture2D" uid="uid://vf607rsmhl7u" path="res://Animaciones/w Enemy Orco 1/attack/sprite_07.png" id="16_yfetp"]
-[ext_resource type="Texture2D" uid="uid://c2t7dj5xio6wd" path="res://Animaciones/w Enemy Orco 1/attack/sprite_08.png" id="17_gm2pt"]
+[ext_resource type="Texture2D" uid="uid://b54g353ulasuu" path="res://Animaciones/w Enemy Orco 1/attack/adelante/orco04.png" id="14_28apa"]
+[ext_resource type="Texture2D" uid="uid://bw5xfdrrrxptl" path="res://Animaciones/w Enemy Orco 1/attack/adelante/orco05.png" id="15_uqfon"]
+[ext_resource type="Texture2D" uid="uid://cfuuvdfqpfce3" path="res://Animaciones/w Enemy Orco 1/attack/adelante/orco06.png" id="16_iaoe6"]
+[ext_resource type="Texture2D" uid="uid://b2q17ipt12q06" path="res://Animaciones/w Enemy Orco 1/attack/adelante/orco07.png" id="17_ncdrb"]
+[ext_resource type="Texture2D" uid="uid://bn2txv2p05pje" path="res://Animaciones/w Enemy Orco 1/attack/adelante/orco08.png" id="18_wsfgd"]
+[ext_resource type="Texture2D" uid="uid://b28aeywk7rjg4" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco09.png" id="19_nmuoj"]
+[ext_resource type="Texture2D" uid="uid://u4pc6eoiotd2" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco10.png" id="20_n2yjn"]
+[ext_resource type="Texture2D" uid="uid://besogxuyxgsd5" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco11.png" id="21_1d8x5"]
+[ext_resource type="Texture2D" uid="uid://b016fw4g2biet" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco12.png" id="22_smrhx"]
+[ext_resource type="Texture2D" uid="uid://b5mx6opaycwbw" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco13.png" id="23_horok"]
+[ext_resource type="Texture2D" uid="uid://cld10nel7dmfb" path="res://Animaciones/w Enemy Orco 1/attack/izquierda/orco14.png" id="24_wygrx"]
+[ext_resource type="Texture2D" uid="uid://qj6iqtlyoj2p" path="res://Animaciones/w Enemy Orco 1/attack/derecha/orco15.png" id="25_pnedv"]
+[ext_resource type="Texture2D" uid="uid://27wptbjnc5vn" path="res://Animaciones/w Enemy Orco 1/attack/derecha/orco16.png" id="26_5hi5p"]
+[ext_resource type="Texture2D" uid="uid://p62v1oqak5ni" path="res://Animaciones/w Enemy Orco 1/attack/derecha/orco17.png" id="27_5w13g"]
+[ext_resource type="Texture2D" uid="uid://iq6itrmfype4" path="res://Animaciones/w Enemy Orco 1/attack/derecha/orco18.png" id="28_vpb56"]
+[ext_resource type="Texture2D" uid="uid://dgx6mnmw4cbev" path="res://Animaciones/w Enemy Orco 1/attack/derecha/orco19.png" id="29_j065n"]
+[ext_resource type="Texture2D" uid="uid://dnae7soki4pb0" path="res://Animaciones/w Enemy Orco 1/attack/atras/orco22.png" id="30_0urjv"]
+[ext_resource type="Texture2D" uid="uid://cky2jivn1kggt" path="res://Animaciones/w Enemy Orco 1/attack/atras/orco23.png" id="31_1q2ec"]
+[ext_resource type="Texture2D" uid="uid://b1nd41q7r474" path="res://Animaciones/w Enemy Orco 1/attack/atras/orco24.png" id="32_iwmo4"]
+[ext_resource type="Texture2D" uid="uid://ceunikvjduitm" path="res://Animaciones/w Enemy Orco 1/attack/atras/orco25.png" id="33_ox53c"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_42btv"]
 animations = [{
@@ -78,32 +94,80 @@ animations = [{
 }, {
 "frames": [{
 "duration": 0.8,
-"texture": ExtResource("14_awnwb")
+"texture": ExtResource("14_28apa")
 }, {
 "duration": 0.8,
-"texture": ExtResource("15_xxlj0")
+"texture": ExtResource("15_uqfon")
 }, {
 "duration": 0.8,
-"texture": ExtResource("16_yfetp")
+"texture": ExtResource("16_iaoe6")
 }, {
 "duration": 0.8,
-"texture": ExtResource("17_gm2pt")
+"texture": ExtResource("17_ncdrb")
+}, {
+"duration": 0.8,
+"texture": ExtResource("18_wsfgd")
 }],
 "loop": 1,
 "name": &"attack_down",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 0.7,
+"texture": ExtResource("19_nmuoj")
+}, {
+"duration": 0.7,
+"texture": ExtResource("20_n2yjn")
+}, {
+"duration": 0.7,
+"texture": ExtResource("21_1d8x5")
+}, {
+"duration": 0.7,
+"texture": ExtResource("22_smrhx")
+}, {
+"duration": 0.7,
+"texture": ExtResource("23_horok")
+}, {
+"duration": 0.7,
+"texture": ExtResource("24_wygrx")
+}],
 "loop": 1,
 "name": &"attack_left",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 0.8,
+"texture": ExtResource("25_pnedv")
+}, {
+"duration": 0.8,
+"texture": ExtResource("26_5hi5p")
+}, {
+"duration": 0.8,
+"texture": ExtResource("27_5w13g")
+}, {
+"duration": 0.8,
+"texture": ExtResource("28_vpb56")
+}, {
+"duration": 0.8,
+"texture": ExtResource("29_j065n")
+}],
 "loop": 1,
 "name": &"attack_right",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_0urjv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_1q2ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_iwmo4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ox53c")
+}],
 "loop": 1,
 "name": &"attack_up",
 "speed": 5.0
@@ -121,9 +185,10 @@ z_index = -1
 position = Vector2(2.3841858e-07, -2.3841858e-07)
 scale = Vector2(1.09525, 1.21875)
 sprite_frames = SubResource("SpriteFrames_42btv")
-animation = &"attack_down"
-frame_progress = 0.019798683
+animation = &"attack_up"
+frame_progress = 0.084904596
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=505013049]
+visible = false
 position = Vector2(0.5, 3)
 shape = SubResource("RectangleShape2D_iifgy")

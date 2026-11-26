@@ -1,3 +1,4 @@
+ProgressBar
 Button
 Label
 VBoxContainer
@@ -5,7 +6,6 @@ Control
 ColorRect
 AnimatedSprite2D
 HBoxContainer
-ProgressBar
 CanvasLayer
 TextureRect
 Node2D

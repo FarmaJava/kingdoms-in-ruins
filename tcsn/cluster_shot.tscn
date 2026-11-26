@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://d2qmh1hc7inxj"]
+
+[ext_resource type="Script" uid="uid://bpre3x6m0pyk2" path="res://gd/bola_de_fuego.gd" id="1_ij3w7"]
+[ext_resource type="Texture2D" uid="uid://x1615mplk5qa" path="res://Animaciones/Bola de fuego/Bola_1.png" id="2_mcug5"]
+[ext_resource type="Texture2D" uid="uid://60f31ap52ehn" path="res://Animaciones/Bola de fuego/Bola_2.png" id="3_lg8p3"]
+[ext_resource type="Texture2D" uid="uid://blgikp553qd27" path="res://Animaciones/Bola de fuego/Bola_3.png" id="4_ug82f"]
+[ext_resource type="Texture2D" uid="uid://cicw5hchq1eda" path="res://Animaciones/Bola de fuego/Bola_4.png" id="5_amumr"]
+[ext_resource type="Texture2D" uid="uid://glgmeunqqicj" path="res://Animaciones/Bola de fuego/Bola_5.png" id="6_84yi8"]
+[ext_resource type="Texture2D" uid="uid://dwh735cqwak24" path="res://Animaciones/Bola de fuego/Bola_6.png" id="7_d0c1j"]
+[ext_resource type="Texture2D" uid="uid://bj0deikrddm3a" path="res://Animaciones/Bola de fuego/Bola_7.png" id="8_mxcs8"]
+[ext_resource type="Texture2D" uid="uid://85ehqtb37ajq" path="res://Animaciones/Bola de fuego/Bola_8.png" id="9_ic1dx"]
+[ext_resource type="Texture2D" uid="uid://bu6mfvuuey5a7" path="res://Animaciones/Bola de fuego/Bola_9.png" id="10_xjyja"]
+[ext_resource type="Texture2D" uid="uid://du3jgefkq6f8b" path="res://Animaciones/Bola de fuego destroy/Bola_0.png" id="11_abj0t"]
+[ext_resource type="Texture2D" uid="uid://ron2v12jyjnb" path="res://Animaciones/Bola de fuego destroy/Bola_1.png" id="12_w7q24"]
+[ext_resource type="Texture2D" uid="uid://dx35705681jy4" path="res://Animaciones/Bola de fuego destroy/Bola_2.png" id="13_6ednn"]
+[ext_resource type="Texture2D" uid="uid://cys1m2v0e32vx" path="res://Animaciones/Bola de fuego destroy/Bola_3.png" id="14_awh2m"]
+[ext_resource type="Texture2D" uid="uid://b4lunklv7jug3" path="res://Animaciones/Bola de fuego destroy/Bola_4.png" id="15_w34gq"]
+[ext_resource type="Texture2D" uid="uid://3waqmaxb7cbt" path="res://Animaciones/Bola de fuego destroy/Bola_5.png" id="16_pc36y"]
+[ext_resource type="Texture2D" uid="uid://cay6teed7imy0" path="res://Animaciones/Bola de fuego destroy/Bola_6.png" id="17_xafnf"]
+[ext_resource type="Texture2D" uid="uid://c2ur5hkienl41" path="res://Animaciones/Bola de fuego destroy/Bola_7.png" id="18_fxub5"]
+[ext_resource type="Texture2D" uid="uid://cvw6jbds2katk" path="res://Animaciones/Bola de fuego destroy/Bola_8.png" id="19_gouek"]
+[ext_resource type="Texture2D" uid="uid://bcay3w7vlik8x" path="res://Animaciones/Bola de fuego destroy/Bola_9.png" id="20_g3spx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_42btv"]
+animations = [{
+"frames": [{
+"duration": 0.01,
+"texture": ExtResource("2_mcug5")
+}, {
+"duration": 0.5,
+"texture": ExtResource("3_lg8p3")
+}, {
+"duration": 0.5,
+"texture": ExtResource("4_ug82f")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_amumr")
+}, {
+"duration": 0.5,
+"texture": ExtResource("6_84yi8")
+}, {
+"duration": 0.5,
+"texture": ExtResource("7_d0c1j")
+}, {
+"duration": 0.5,
+"texture": ExtResource("8_mxcs8")
+}, {
+"duration": 0.5,
+"texture": ExtResource("9_ic1dx")
+}, {
+"duration": 0.5,
+"texture": ExtResource("10_xjyja")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 0.11,
+"texture": ExtResource("11_abj0t")
+}, {
+"duration": 0.11,
+"texture": ExtResource("12_w7q24")
+}, {
+"duration": 0.11,
+"texture": ExtResource("13_6ednn")
+}, {
+"duration": 0.11,
+"texture": ExtResource("14_awh2m")
+}, {
+"duration": 0.11,
+"texture": ExtResource("15_w34gq")
+}, {
+"duration": 0.11,
+"texture": ExtResource("16_pc36y")
+}, {
+"duration": 0.11,
+"texture": ExtResource("17_xafnf")
+}, {
+"duration": 0.11,
+"texture": ExtResource("18_fxub5")
+}, {
+"duration": 0.11,
+"texture": ExtResource("19_gouek")
+}, {
+"duration": 0.2,
+"texture": ExtResource("20_g3spx")
+}],
+"loop": 0,
+"name": &"impact",
+"speed": 6.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_42btv"]
+radius = 14.0
+
+[node name="Area2D" type="Area2D" unique_id=1248499292]
+script = ExtResource("1_ij3w7")
+max_range = 50.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=254907927]
+modulate = Color(0.41346896, 2.337528, 2.9189084, 1)
+sprite_frames = SubResource("SpriteFrames_42btv")
+animation = &"fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1286196975]
+visible = false
+position = Vector2(1, 0)
+shape = SubResource("CircleShape2D_42btv")

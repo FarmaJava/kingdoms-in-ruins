@@ -6,45 +6,118 @@
 [ext_resource type="Texture2D" uid="uid://xs2mdormffa0" path="res://Animaciones/down/pixil-frame-0.png" id="4_4k2k6"]
 [ext_resource type="Texture2D" uid="uid://j51e0v025ec" path="res://Animaciones/down/pixil-frame-1.png" id="5_0rl1p"]
 [ext_resource type="PackedScene" uid="uid://dkrfrg7ptcuif" path="res://tcsn/bola de fuego.tscn" id="5_7mycd"]
+[ext_resource type="Texture2D" uid="uid://bwgqwwajn5jl6" path="res://Animaciones/idle/mago0.png" id="5_64m8u"]
+[ext_resource type="PackedScene" uid="uid://d2qmh1hc7inxj" path="res://tcsn/cluster_shot.tscn" id="5_jiec2"]
+[ext_resource type="Texture2D" uid="uid://dxtn7id1s8mks" path="res://Animaciones/idle/mago1.png" id="6_daq4s"]
+[ext_resource type="PackedScene" uid="uid://cfpeoci4wphfu" path="res://tcsn/shockwave_effect.tscn" id="6_g6deq"]
 [ext_resource type="Texture2D" uid="uid://0ch2opd13dxu" path="res://Animaciones/down/pixil-frame-2.png" id="6_ok6jj"]
+[ext_resource type="Texture2D" uid="uid://ckdgkqs6wnw4d" path="res://Animaciones/idle/mago2.png" id="7_ex3qm"]
 [ext_resource type="Texture2D" uid="uid://cxkhmobtb5guc" path="res://Animaciones/down/pixil-frame-3.png" id="7_facbu"]
+[ext_resource type="Texture2D" uid="uid://wyvauxjua7e" path="res://Animaciones/idle/mago3.png" id="8_28db2"]
 [ext_resource type="Texture2D" uid="uid://v6vc4cfpb82l" path="res://Animaciones/down/pixil-frame-4.png" id="8_b1qrp"]
+[ext_resource type="Texture2D" uid="uid://cue2d05n6fokd" path="res://Animaciones/idle/mago4.png" id="9_06oge"]
 [ext_resource type="Texture2D" uid="uid://ca7arwhiwqkua" path="res://Animaciones/down/pixil-frame-5.png" id="9_come4"]
+[ext_resource type="Texture2D" uid="uid://ba3f4elabt5b8" path="res://Animaciones/idle/mago5.png" id="10_88mj7"]
 [ext_resource type="Texture2D" uid="uid://c5rdvfgff56xf" path="res://Animaciones/down/pixil-frame-6.png" id="10_h8e4i"]
 [ext_resource type="Texture2D" uid="uid://da4i3amco6w4" path="res://Animaciones/left/pixil-frame-0.png" id="11_4lmeg"]
+[ext_resource type="Texture2D" uid="uid://ctli6p1edynek" path="res://Animaciones/Mago levelup/mago00.png" id="11_k715n"]
 [ext_resource type="Texture2D" uid="uid://c0fixvlj8fcp2" path="res://Animaciones/left/pixil-frame-1.png" id="12_0cp0l"]
+[ext_resource type="Texture2D" uid="uid://cuhrpnh6112mw" path="res://Animaciones/Mago levelup/mago01.png" id="12_pd3bx"]
 [ext_resource type="Texture2D" uid="uid://cylux0kh53fr4" path="res://Animaciones/left/pixil-frame-2.png" id="13_d2t1y"]
+[ext_resource type="Texture2D" uid="uid://c8fj564xbsns6" path="res://Animaciones/Mago levelup/mago02.png" id="13_x4amf"]
+[ext_resource type="Texture2D" uid="uid://b10pmlsqpf08h" path="res://Animaciones/Mago levelup/mago03.png" id="14_cbe2l"]
 [ext_resource type="Texture2D" uid="uid://ccnrtjt5gkpm3" path="res://Animaciones/left/pixil-frame-3.png" id="14_gngh3"]
 [ext_resource type="Texture2D" uid="uid://b3ewjx3fkvh3j" path="res://Animaciones/left/pixil-frame-4.png" id="15_0n3wm"]
+[ext_resource type="Texture2D" uid="uid://d15jhxqxiorft" path="res://Animaciones/Mago levelup/mago04.png" id="15_aafee"]
+[ext_resource type="Texture2D" uid="uid://cqd3nxr1551fo" path="res://Animaciones/Mago levelup/mago05.png" id="16_2p660"]
 [ext_resource type="Texture2D" uid="uid://b7kni3byhm1u" path="res://Animaciones/left/pixil-frame-5.png" id="16_qnost"]
+[ext_resource type="Texture2D" uid="uid://dekkmnew1ktm0" path="res://Animaciones/Mago levelup/mago06.png" id="17_ones4"]
 [ext_resource type="Texture2D" uid="uid://chn8rbaqbkdxb" path="res://Animaciones/left/pixil-frame-6.png" id="17_wnkbs"]
+[ext_resource type="Texture2D" uid="uid://dnuvr268np4lt" path="res://Animaciones/Mago levelup/mago07.png" id="18_dljte"]
 [ext_resource type="Texture2D" uid="uid://dl0cjth6baree" path="res://Animaciones/right/pixil-frame-0.png" id="18_f6a44"]
 [ext_resource type="Texture2D" uid="uid://1vcv6dwbs4xp" path="res://Animaciones/right/pixil-frame-1.png" id="19_0cbny"]
+[ext_resource type="Texture2D" uid="uid://cwhv2nlrwl2a0" path="res://Animaciones/Mago levelup/mago08.png" id="19_0fuw2"]
 [ext_resource type="Texture2D" uid="uid://nlnvprxoobuy" path="res://Animaciones/right/pixil-frame-2.png" id="20_hrvbo"]
+[ext_resource type="Texture2D" uid="uid://bkho3wr7fe4e1" path="res://Animaciones/Mago levelup/mago09.png" id="20_qw4y0"]
+[ext_resource type="Texture2D" uid="uid://ditk5317gkp0o" path="res://Animaciones/Mago levelup/mago10.png" id="21_ieuy2"]
 [ext_resource type="Texture2D" uid="uid://c6osfxkih6hpb" path="res://Animaciones/right/pixil-frame-3.png" id="21_uypp3"]
+[ext_resource type="Texture2D" uid="uid://fhpbfytu0fiw" path="res://Animaciones/Mago levelup/mago11.png" id="22_6mbl4"]
 [ext_resource type="Texture2D" uid="uid://rsbe6fncn8mr" path="res://Animaciones/right/pixil-frame-4.png" id="22_blkrb"]
+[ext_resource type="Texture2D" uid="uid://cc1kg05xn035q" path="res://Animaciones/mago skills/daño/mmago00.png" id="23_83v3k"]
 [ext_resource type="Texture2D" uid="uid://clgqap6evphxm" path="res://Animaciones/right/pixil-frame-5.png" id="23_abqjc"]
 [ext_resource type="Texture2D" uid="uid://4mnpta1wv40y" path="res://Animaciones/right/pixil-frame-6.png" id="24_6iyjs"]
+[ext_resource type="Texture2D" uid="uid://iax8xwxbgacg" path="res://Animaciones/mago skills/daño/mmago01.png" id="24_kvtpf"]
 [ext_resource type="Texture2D" uid="uid://cqow4cruvynwj" path="res://Animaciones/up/pixil-frame-0.png" id="25_4w656"]
+[ext_resource type="Texture2D" uid="uid://nq6qq7rswaw8" path="res://Animaciones/mago skills/daño/mmago02.png" id="25_6fvjc"]
 [ext_resource type="Texture2D" uid="uid://b7nxq8mu45amp" path="res://Animaciones/up/pixil-frame-1.png" id="26_e71vb"]
+[ext_resource type="Texture2D" uid="uid://jvmhkmtlrydn" path="res://Animaciones/mago skills/daño/mmago03.png" id="26_jiec2"]
+[ext_resource type="Texture2D" uid="uid://di0rvhj04i783" path="res://Animaciones/mago skills/daño/mmago04.png" id="27_g6deq"]
 [ext_resource type="Texture2D" uid="uid://dpbuqu881212a" path="res://Animaciones/up/pixil-frame-2.png" id="27_rnkwl"]
+[ext_resource type="Texture2D" uid="uid://b6o4dvt7psyfh" path="res://Animaciones/mago skills/daño/mmago05.png" id="28_adnup"]
 [ext_resource type="Texture2D" uid="uid://dlgxgslxbvlvd" path="res://Animaciones/up/pixil-frame-3.png" id="28_vke2r"]
+[ext_resource type="Texture2D" uid="uid://std15n75oip3" path="res://Animaciones/mago skills/daño/mmago06.png" id="29_icya8"]
 [ext_resource type="Texture2D" uid="uid://bquerybo0fhmt" path="res://Animaciones/up/pixil-frame-4.png" id="29_uit24"]
 [ext_resource type="Texture2D" uid="uid://7hgf75hs7i7j" path="res://Animaciones/up/pixil-frame-5.png" id="30_ruth0"]
+[ext_resource type="Texture2D" uid="uid://dd16qwt8f4yle" path="res://Animaciones/mago skills/daño/mmago07.png" id="30_tvby5"]
+[ext_resource type="Texture2D" uid="uid://cwl0klg41mi5" path="res://Animaciones/mago skills/daño/mmago08.png" id="31_iohjh"]
 [ext_resource type="Texture2D" uid="uid://nxqwnsawmjlh" path="res://Animaciones/up/pixil-frame-6.png" id="31_rm4vd"]
+[ext_resource type="Texture2D" uid="uid://bqm8s108dmaja" path="res://Animaciones/mago skills/daño/mmago09.png" id="32_6d10a"]
 [ext_resource type="Texture2D" uid="uid://dr8flimrgaqxb" path="res://Animaciones/up/pixil-frame-7.png" id="32_pjyto"]
+[ext_resource type="Texture2D" uid="uid://kvtgv57hjl73" path="res://Animaciones/mago skills/daño/mmago10.png" id="33_u6g8s"]
+[ext_resource type="Texture2D" uid="uid://cjime5dtjam0t" path="res://Animaciones/mago skills/daño/mmago11.png" id="34_sn2wt"]
 [ext_resource type="Texture2D" uid="uid://bgbhiramopx7t" path="res://sprite/Barra de vida.png" id="35_cyobk"]
 [ext_resource type="PackedScene" uid="uid://cpnwqvts4n45l" path="res://tcsn/Tree_dead.tscn" id="35_dmrp1"]
+[ext_resource type="Texture2D" uid="uid://k3jk273fo6xu" path="res://Animaciones/mago skills/daño/mmago12.png" id="35_yke0o"]
 [ext_resource type="Texture2D" uid="uid://djifb8doiylht" path="res://sprite/Progress_bar.png" id="36_m5d83"]
+[ext_resource type="Texture2D" uid="uid://c47m5b5k6ij6" path="res://Animaciones/mago skills/vida/mago00.png" id="36_nqe1r"]
 [ext_resource type="Script" uid="uid://d2c7my2b85xja" path="res://gd/Progress_bar.gd" id="36_ok6jj"]
+[ext_resource type="Texture2D" uid="uid://bwehiw0knjlmu" path="res://Animaciones/mago skills/vida/mago01.png" id="37_2sbh4"]
+[ext_resource type="Texture2D" uid="uid://i5a31dhf71hq" path="res://Animaciones/mago skills/vida/mago02.png" id="38_jc2xy"]
 [ext_resource type="PackedScene" uid="uid://rof7afexod55" path="res://tcsn/Tree.tscn" id="38_m5d83"]
 [ext_resource type="Script" uid="uid://cyjphlp8i7c21" path="res://gd/ManaBar.gd" id="39_ebjat"]
+[ext_resource type="Texture2D" uid="uid://b512q6eidi0ch" path="res://Animaciones/mago skills/vida/mago03.png" id="39_lp0ho"]
+[ext_resource type="Texture2D" uid="uid://bpltyknrduspt" path="res://Animaciones/mago skills/vida/mago04.png" id="40_mnwm3"]
 [ext_resource type="PackedScene" uid="uid://ca3qh8jra266b" path="res://tcsn/rock_small.tscn" id="40_rc713"]
 [ext_resource type="Script" uid="uid://b2c3r0jjx6y1v" path="res://gd/SkillPanel.gd" id="40_wdn2o"]
+[ext_resource type="Texture2D" uid="uid://b5rpf6p4xeijl" path="res://Animaciones/mago skills/vida/mago05.png" id="41_6xnkw"]
 [ext_resource type="PackedScene" uid="uid://tmostgiac02" path="res://tcsn/cristal.tscn" id="41_tt8nk"]
 [ext_resource type="Script" uid="uid://nf7d2wo6g820" path="res://gd/stats_hud.gd" id="41_xc147"]
 [ext_resource type="PackedScene" uid="uid://cy8gr7nrahp3g" path="res://tcsn/game_over_panel.tscn" id="42_div5l"]
 [ext_resource type="PackedScene" uid="uid://cnq46tp5patfw" path="res://tcsn/Rock.tscn" id="42_ebjat"]
+[ext_resource type="Texture2D" uid="uid://iob7rup3a2fn" path="res://Animaciones/mago skills/vida/mago06.png" id="42_tm8b5"]
+[ext_resource type="Texture2D" uid="uid://d0h5kdpl700pm" path="res://Animaciones/mago skills/vida/mago07.png" id="43_wcskk"]
+[ext_resource type="Texture2D" uid="uid://dplryf2g80pts" path="res://Animaciones/mago skills/vida/mago08.png" id="44_wq42d"]
+[ext_resource type="Texture2D" uid="uid://duvordxl318rq" path="res://Animaciones/mago skills/vida/mago09.png" id="45_vvq8t"]
+[ext_resource type="Texture2D" uid="uid://clmp0pq8rc40m" path="res://Animaciones/mago skills/vida/mago10.png" id="46_xp8eh"]
+[ext_resource type="Texture2D" uid="uid://d2nsqmo1704l6" path="res://Animaciones/mago skills/vida/mago11.png" id="47_hro2c"]
+[ext_resource type="Texture2D" uid="uid://bij84375v8kbv" path="res://Animaciones/mago skills/vida/mago12.png" id="48_v2fo0"]
+[ext_resource type="Texture2D" uid="uid://dnqq08oy6vjqg" path="res://Animaciones/mago skills/mana/mago00.png" id="49_5omkr"]
+[ext_resource type="Texture2D" uid="uid://m7by8a8iq3lx" path="res://Animaciones/mago skills/mana/mago01.png" id="50_1my7a"]
+[ext_resource type="Texture2D" uid="uid://6bqtym2pktjs" path="res://Animaciones/mago skills/mana/mago02.png" id="51_0smkd"]
+[ext_resource type="Texture2D" uid="uid://uxdckm5fxx8" path="res://Animaciones/mago skills/mana/mago03.png" id="52_f8bii"]
+[ext_resource type="Texture2D" uid="uid://ryow3upb1qeu" path="res://Animaciones/mago skills/mana/mago04.png" id="53_1t8f3"]
+[ext_resource type="Texture2D" uid="uid://07x8cpgu4ck4" path="res://Animaciones/mago skills/mana/mago05.png" id="54_83ojm"]
+[ext_resource type="Texture2D" uid="uid://cqs4cdqwjokwg" path="res://Animaciones/mago skills/mana/mago06.png" id="55_eqtlj"]
+[ext_resource type="Texture2D" uid="uid://dkmbarnvijdyr" path="res://Animaciones/mago skills/mana/mago07.png" id="56_p1evt"]
+[ext_resource type="Texture2D" uid="uid://cfjrwjyb38dld" path="res://Animaciones/mago skills/mana/mago08.png" id="57_mx8mp"]
+[ext_resource type="Texture2D" uid="uid://b36qx4rft20i5" path="res://Animaciones/mago skills/mana/mago09.png" id="58_2qj3b"]
+[ext_resource type="Texture2D" uid="uid://bsyrlwge2q8fi" path="res://Animaciones/mago skills/mana/mago10.png" id="59_cqeam"]
+[ext_resource type="Texture2D" uid="uid://c83en0etmxvhe" path="res://Animaciones/mago skills/mana/mago11.png" id="60_je43a"]
+[ext_resource type="Texture2D" uid="uid://8w7lp4fqhf2b" path="res://Animaciones/mago skills/mana/mago12.png" id="61_oy644"]
+[ext_resource type="Texture2D" uid="uid://id4clnlrp468" path="res://Animaciones/mago skills/velocidad/magom00.png" id="62_6ubxp"]
+[ext_resource type="Texture2D" uid="uid://lae02fow3lqi" path="res://Animaciones/mago skills/velocidad/magom01.png" id="63_vs2kf"]
+[ext_resource type="Texture2D" uid="uid://benqhyi4ei25j" path="res://Animaciones/mago skills/velocidad/magom02.png" id="64_lnixu"]
+[ext_resource type="Texture2D" uid="uid://cvmbch0u8t18f" path="res://Animaciones/mago skills/velocidad/magom03.png" id="65_r3ot0"]
+[ext_resource type="Texture2D" uid="uid://cfbq7yhbn3ycu" path="res://Animaciones/mago skills/velocidad/magom04.png" id="66_bpi80"]
+[ext_resource type="Texture2D" uid="uid://blge51ej42y0o" path="res://Animaciones/mago skills/velocidad/magom05.png" id="67_0m6j6"]
+[ext_resource type="Texture2D" uid="uid://b0nisjjlcyaud" path="res://Animaciones/mago skills/velocidad/magom06.png" id="68_kf3vq"]
+[ext_resource type="Texture2D" uid="uid://dxwrkt1dd4wp7" path="res://Animaciones/mago skills/velocidad/magom07.png" id="69_6p2ax"]
+[ext_resource type="Texture2D" uid="uid://3fobkthcnpyw" path="res://Animaciones/mago skills/velocidad/magom08.png" id="70_u00hk"]
+[ext_resource type="Texture2D" uid="uid://cj8val0vytmfn" path="res://Animaciones/mago skills/velocidad/magom09.png" id="71_e4frf"]
+[ext_resource type="Texture2D" uid="uid://dpq1aybgj26pa" path="res://Animaciones/mago skills/velocidad/magom10.png" id="72_brbt4"]
+[ext_resource type="Texture2D" uid="uid://ux08w7natnai" path="res://sprite/barra de vida vacia of.png" id="106_adnup"]
+[ext_resource type="Texture2D" uid="uid://dmcrr7ikdug70" path="res://sprite/Barra de vida of.png" id="107_icya8"]
+[ext_resource type="Script" uid="uid://iufp3yipuble" path="res://tcsn/charge_bar.gd" id="113_adnup"]
 
 [sub_resource type="GDScript" id="GDScript_tt8nk"]
 script/source = "extends Node2D
@@ -104,17 +177,238 @@ func _get_spawn_position() -> Vector2:
 [sub_resource type="SpriteFrames" id="SpriteFrames_7mycd"]
 animations = [{
 "frames": [{
-"duration": 0.4,
-"texture": ExtResource("4_4k2k6")
+"duration": 0.8,
+"texture": ExtResource("5_64m8u")
+}, {
+"duration": 0.8,
+"texture": ExtResource("6_daq4s")
+}, {
+"duration": 0.8,
+"texture": ExtResource("7_ex3qm")
+}, {
+"duration": 0.8,
+"texture": ExtResource("8_28db2")
+}, {
+"duration": 0.8,
+"texture": ExtResource("9_06oge")
+}, {
+"duration": 0.8,
+"texture": ExtResource("10_88mj7")
 }],
 "loop": 1,
-"name": &"a",
+"name": &"idle",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 0.9,
+"texture": ExtResource("11_k715n")
+}, {
+"duration": 0.9,
+"texture": ExtResource("12_pd3bx")
+}, {
+"duration": 0.9,
+"texture": ExtResource("13_x4amf")
+}, {
+"duration": 0.9,
+"texture": ExtResource("14_cbe2l")
+}, {
+"duration": 0.9,
+"texture": ExtResource("15_aafee")
+}, {
+"duration": 0.9,
+"texture": ExtResource("16_2p660")
+}, {
+"duration": 0.8,
+"texture": ExtResource("17_ones4")
+}, {
+"duration": 0.8,
+"texture": ExtResource("18_dljte")
+}, {
+"duration": 0.8,
+"texture": ExtResource("19_0fuw2")
+}, {
+"duration": 0.8,
+"texture": ExtResource("20_qw4y0")
+}, {
+"duration": 0.8,
+"texture": ExtResource("21_ieuy2")
+}, {
+"duration": 0.8,
+"texture": ExtResource("22_6mbl4")
+}],
 "loop": 1,
 "name": &"level_up",
-"speed": 5.0
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_83v3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_kvtpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_6fvjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_jiec2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_g6deq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_adnup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_icya8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_tvby5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_iohjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6d10a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_u6g8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_sn2wt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_yke0o")
+}],
+"loop": 1,
+"name": &"skill_damage",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_nqe1r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_2sbh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_jc2xy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_lp0ho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_mnwm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_6xnkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_tm8b5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_wcskk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_wq42d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_vvq8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_xp8eh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_hro2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_v2fo0")
+}],
+"loop": 1,
+"name": &"skill_health",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_5omkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_1my7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_0smkd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_f8bii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_1t8f3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_83ojm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_eqtlj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_p1evt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_mx8mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_2qj3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_cqeam")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_je43a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_oy644")
+}],
+"loop": 1,
+"name": &"skill_mana",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("62_6ubxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_vs2kf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_lnixu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_r3ot0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_bpi80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_0m6j6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_kf3vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_6p2ax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_u00hk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_e4frf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_brbt4")
+}],
+"loop": 1,
+"name": &"skill_speed",
+"speed": 11.0
 }, {
 "frames": [{
 "duration": 0.4,
@@ -251,6 +545,8 @@ fireball_scene = ExtResource("5_7mycd")
 damage_per_level = 8.0
 fireball_mana_cost = 5.0
 base_fireball_range = 120.0
+cluster_scene = ExtResource("5_jiec2")
+shockwave_effect_scene = ExtResource("6_g6deq")
 base_speed = 100.0
 speed_per_level = 30.0
 health_per_level = 30.0
@@ -262,7 +558,8 @@ mana_regen_per_level = 1.9
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1078474622]
 position = Vector2(0, -3.8146973e-05)
 sprite_frames = SubResource("SpriteFrames_7mycd")
-animation = &"level_up"
+animation = &"idle"
+frame_progress = 0.58843625
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=2053105404]
 position = Vector2(-7.6293945e-06, -2.8312206e-05)
@@ -1006,8 +1303,8 @@ offset_left = 9.0
 offset_top = 6.0
 offset_right = 16.960007
 offset_bottom = 1.1599998
-texture_under = ExtResource("35_cyobk")
-texture_progress = ExtResource("36_m5d83")
+texture_under = ExtResource("106_adnup")
+texture_progress = ExtResource("107_icya8")
 script = ExtResource("36_ok6jj")
 
 [node name="ManaBar" type="TextureProgressBar" parent="UI" unique_id=1131240438]
@@ -1015,9 +1312,9 @@ anchors_preset = -1
 anchor_right = 0.257
 anchor_bottom = 0.058000002
 offset_left = 10.0
-offset_top = 26.0
-offset_right = 17.960007
-offset_bottom = 21.16
+offset_top = 55.0
+offset_right = 18.0
+offset_bottom = 50.199997
 texture_under = ExtResource("35_cyobk")
 texture_progress = ExtResource("36_m5d83")
 script = ExtResource("39_ebjat")
@@ -1040,9 +1337,9 @@ anchor_top = -4.373
 anchor_right = 0.901
 anchor_bottom = -3.9310002
 offset_left = 11.0
-offset_top = 0.046020508
+offset_top = 28.04602
 offset_right = -0.012008667
-offset_bottom = -0.037963867
+offset_bottom = 28.962036
 
 [node name="LevelLabel" type="Label" parent="UI/SkillPanel" unique_id=1624594572]
 layout_mode = 1
@@ -1155,6 +1452,13 @@ offset_right = 133.5
 offset_bottom = 23.0
 
 [node name="GameOverPanel" parent="UI" unique_id=121653420 instance=ExtResource("42_div5l")]
+
+[node name="ChargeBar" type="ProgressBar" parent="UI" unique_id=1538948744]
+offset_left = 458.0
+offset_top = 563.0
+offset_right = 559.0
+offset_bottom = 590.0
+script = ExtResource("113_adnup")
 
 [node name="Rock_small" type="Node2D" parent="." unique_id=348225032]
 

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cfpeoci4wphfu"]
+
+[ext_resource type="Script" uid="uid://ciogrtayxoc6m" path="res://tcsn/shockwave_effect.gd" id="1_qmnyp"]
+
+[node name="Node2D" type="Node2D" unique_id=390313589]
+script = ExtResource("1_qmnyp")
